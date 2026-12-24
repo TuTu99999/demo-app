@@ -12,8 +12,8 @@ public class MainActivity extends Activity {
         super.onCreate(savedInstanceState);
         TextView text = new TextView(this);
         text.setGravity(Gravity.CENTER);
-        text.setTextSize(26);
-        text.setText("Demo App đã được cập nhật qua ReleasePass\nPhiên bản " + BuildConfig.VERSION_NAME);
+        text.setTextSize(24);
+        text.setText("Xin chào từ Demo App — bản phát hành qua ReleasePass\nPhiên bản " + BuildConfig.VERSION_NAME);
         setContentView(text);
     }
 }
