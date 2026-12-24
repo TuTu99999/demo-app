@@ -13,7 +13,7 @@ public class MainActivity extends Activity {
         TextView text = new TextView(this);
         text.setGravity(Gravity.CENTER);
         text.setTextSize(24);
-        text.setText("Xin chào từ Demo App\nPhiên bản " + BuildConfig.VERSION_NAME);
+        text.setText("Xin chào từ Demo App — bản phát hành qua ReleasePass\nPhiên bản " + BuildConfig.VERSION_NAME);
         setContentView(text);
     }
 }
